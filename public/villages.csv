@@ -1,0 +1,40 @@
+state,district,village
+# Replace the rows below with full village lists. Keep header `state,district,village`.
+# Sample entries provided. Remove comment lines (#) if your CSV parser doesn't support them.
+Andhra Pradesh,West Godavari,Eluru
+Andhra Pradesh,West Godavari,Bhimavaram
+Andhra Pradesh,West Godavari,Tadepalligudem
+Andhra Pradesh,West Godavari,Narsapur
+Andhra Pradesh,West Godavari,Palakollu
+Andhra Pradesh,Krishna,Vijayawada
+Andhra Pradesh,Krishna,Machilipatnam
+Andhra Pradesh,Krishna,Gudivada
+Andhra Pradesh,Krishna,Nuzvid
+Andhra Pradesh,Krishna,Avanigadda
+Andhra Pradesh,East Godavari,Rajahmundry
+Andhra Pradesh,East Godavari,Kakinada
+Andadhra Pradesh,East Godavari,Amalapuram
+Andhra Pradesh,East Godavari,Peddapuram
+Andhra Pradesh,East Godavari,Razole
+Maharashtra,Pune,Pune
+Maharashtra,Pune,Baramati
+Maharashtra,Pune,Haveli
+Maharashtra,Nagpur,Nagpur
+Maharashtra,Nagpur,Katol
+Karnataka,Bengaluru Urban,Bengaluru
+Karnataka,Bengaluru Urban,Yelahanka
+Karnataka,Mysuru,Mysuru
+Tamil Nadu,Chennai,Chennai
+Tamil Nadu,Coimbatore,Coimbatore
+Uttar Pradesh,Lucknow,Lucknow
+Uttar Pradesh,Kanpur Nagar,Kanpur
+Delhi,New Delhi,Connaught Place
+Punjab,Amritsar,Amritsar
+Rajasthan,Jaipur,Jaipur
+Kerala,Thiruvananthapuram,Thiruvananthapuram
+Bihar,Patna,Patna
+West Bengal,Kolkata,Kolkata
+Assam,Guwahati,Guwahati
+
+# Example for future addition (format):
+# State Name,District Name,Village Name

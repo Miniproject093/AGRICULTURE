@@ -1,0 +1,197 @@
+{
+  "states": {
+    "Maharashtra": {
+      "Pune": {
+        "Baramati": "Black soil",
+        "Shirur": "Black soil",
+        "Indapur": "Black soil"
+      },
+      "Nagpur": {
+        "Hingna": "Red soil",
+        "Umred": "Red soil"
+      },
+      "Ahmednagar": {
+        "Parner": "Black soil",
+        "Shrirampur": "Black soil"
+      }
+    },
+    "Karnataka": {
+      "Bengaluru Urban": {
+        "Rajajinagar": "Red soil",
+        "Whitefield": "Lateritic soil",
+        "Yelahanka": "Red soil"
+      },
+      "Kolar": {
+        "Kolar City": "Red soil",
+        "Malur": "Red soil"
+      },
+      "Tumkur": {
+        "Tumkur City": "Black soil",
+        "Kunigal": "Black soil"
+      }
+    },
+    "Uttar Pradesh": {
+      "Agra": {
+        "Sikandra": "Alluvial soil",
+        "Firozabad": "Alluvial soil"
+      },
+      "Lucknow": {
+        "Alambagh": "Alluvial soil",
+        "Gomti Nagar": "Alluvial soil"
+      },
+      "Mathura": {
+        "Mathura City": "Alluvial soil",
+        "Vrindavan": "Alluvial soil"
+      }
+    },
+    "Punjab": {
+      "Ludhiana": {
+        "Ludhiana City": "Alluvial soil",
+        "Samrala": "Alluvial soil"
+      },
+      "Amritsar": {
+        "Amritsar City": "Alluvial soil",
+        "Tarn Taran": "Alluvial soil"
+      },
+      "Patiala": {
+        "Patiala City": "Alluvial soil",
+        "Nabha": "Alluvial soil"
+      }
+    },
+    "Rajasthan": {
+      "Jaipur": {
+        "Jaipur City": "Sandy loam soil",
+        "Chaksu": "Sandy loam soil"
+      },
+      "Jodhpur": {
+        "Jodhpur City": "Desert sandy soil",
+        "Bilara": "Desert sandy soil"
+      },
+      "Udaipur": {
+        "Udaipur City": "Black soil",
+        "Gogunda": "Black soil"
+      }
+    },
+    "Tamil Nadu": {
+      "Coimbatore": {
+        "Coimbatore City": "Red soil",
+        "Pollachi": "Red soil"
+      },
+      "Madurai": {
+        "Madurai City": "Black soil",
+        "Melur": "Black soil"
+      },
+      "Chennai": {
+        "Chennai City": "Lateritic soil",
+        "Tiruvallur": "Lateritic soil"
+      }
+    },
+    "Madhya Pradesh": {
+      "Indore": {
+        "Indore City": "Black soil",
+        "Mhow": "Black soil"
+      },
+      "Bhopal": {
+        "Bhopal City": "Black soil",
+        "Sehore": "Black soil"
+      },
+      "Jabalpur": {
+        "Jabalpur City": "Red soil",
+        "Mandla": "Red soil"
+      }
+    },
+    "Andhra Pradesh": {
+      "Srikakulam": {
+        "Srikakulam": "Red soil",
+        "Amadalavalasa": "Red soil",
+        "Ichchapuram": "Alluvial soil",
+        "Kanchili": "Red soil",
+        "Palakonda": "Red soil"
+      },
+      "Vizianagaram": {
+        "Vizianagaram": "Red soil",
+        "Cheepurupalli": "Red soil",
+        "Bobbili": "Red soil",
+        "Gajapathinagaram": "Red soil",
+        "Pakala": "Red soil"
+      },
+      "Visakhapatnam": {
+        "Visakhapatnam": "Red soil",
+        "Gajuwaka": "Red soil",
+        "Bheemunipatnam": "Red soil",
+        "Narsipatnam": "Laterite soil",
+        "Etcherla": "Laterite soil"
+      },
+      "East Godavari": {
+        "Rajahmundry": "Alluvial soil",
+        "Amalapuram": "Alluvial soil",
+        "Kakinada": "Alluvial soil",
+        "Samalkot": "Alluvial soil",
+        "Peddapuram": "Alluvial soil"
+      },
+      "West Godavari": {
+        "Bhimavaram": "Alluvial soil",
+        "Palakollu": "Alluvial soil",
+        "Tanuku": "Alluvial soil",
+        "Polavaram": "Alluvial soil",
+        "Eluru": "Alluvial soil"
+      },
+      "Krishna": {
+        "Machilipatnam": "Alluvial soil",
+        "Vijayawada": "Alluvial soil",
+        "Gudivada": "Black soil",
+        "Nandivada": "Black soil",
+        "Pamarru": "Alluvial soil"
+      },
+      "Guntur": {
+        "Guntur": "Black soil",
+        "Tenali": "Black soil",
+        "Pedakakani": "Black soil",
+        "Ponnuru": "Black soil",
+        "Nuziveedu": "Alluvial soil"
+      },
+      "Prakasam": {
+        "Ongole": "Red soil",
+        "Kandukur": "Red soil",
+        "Markapur": "Black soil",
+        "Chirala": "Red soil",
+        "Giddalur": "Black soil"
+      },
+      "Nellore": {
+        "Nellore": "Alluvial soil",
+        "Tirupati": "Alluvial soil",
+        "Udayagiri": "Alluvial soil",
+        "Sullurpet": "Alluvial soil",
+        "Kaviti": "Alluvial soil"
+      },
+      "Chittoor": {
+        "Chittoor": "Red soil",
+        "Tirupati": "Red soil",
+        "Srikalahasti": "Red soil",
+        "Kuppam": "Laterite soil",
+        "Madanapalle": "Laterite soil"
+      },
+      "Anantapur": {
+        "Anantapur": "Red soil",
+        "Gooty": "Red soil",
+        "Kalyandrug": "Red soil",
+        "Uravakonda": "Red soil",
+        "Guntakal": "Red soil"
+      },
+      "Kurnool": {
+        "Kurnool": "Black soil",
+        "Adoni": "Red soil",
+        "Nandyal": "Black soil",
+        "Atmakur": "Black soil",
+        "Pattikonda": "Red soil"
+      },
+      "YSR Kadapa": {
+        "Kadapa": "Red soil",
+        "Proddatur": "Red soil",
+        "Pulivendula": "Red soil",
+        "Vempalli": "Red soil",
+        "Rajampet": "Red soil"
+      }
+    }
+  }
+}

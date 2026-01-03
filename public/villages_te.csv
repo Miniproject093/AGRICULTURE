@@ -1,0 +1,14 @@
+# Template CSV for Telugu village names
+# Required columns: state,district,village,telugu_village
+# state,district should be the English names (matching existing `indianLocations`),
+# `telugu_village` should be the Telugu name for the village.
+# Example rows:
+state,district,village,telugu_village
+Andhra Pradesh,Anakapalli,Anakapalli,అనకాపల్లి
+Andhra Pradesh,Anakapalli,Sabbavaram,సబ్బావరం
+Telangana,Hyderabad,Hyderabad,హైదరాబాదు
+Maharashtra,Pune,Pune,పూణే
+
+# Notes:
+# - You may optionally include `telugu_state` and `telugu_district` columns if you want to provide explicit Telugu keys.
+# - Lines starting with `#` are ignored.

@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Earthy Agricultural Theme */
+    --background: 45 30% 97%;
+    --foreground: 30 25% 15%;
+
+    --card: 45 40% 98%;
+    --card-foreground: 30 25% 15%;
+
+    --popover: 45 40% 98%;
+    --popover-foreground: 30 25% 15%;
+
+    /* Fresh Crop Green */
+    --primary: 142 45% 38%;
+    --primary-foreground: 45 30% 98%;
+
+    /* Warm Soil Brown */
+    --secondary: 30 35% 92%;
+    --secondary-foreground: 30 30% 25%;
+
+    --muted: 45 25% 92%;
+    --muted-foreground: 30 15% 45%;
+
+    /* Golden Harvest */
+    --accent: 38 85% 55%;
+    --accent-foreground: 30 25% 15%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success Green */
+    --success: 142 55% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 45 20% 85%;
+    --input: 45 20% 88%;
+    --ring: 142 45% 38%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(142 45% 38%) 0%, hsl(160 40% 45%) 100%);
+    --gradient-earth: linear-gradient(180deg, hsl(45 30% 97%) 0%, hsl(45 25% 92%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(45 40% 98%) 0%, hsl(45 35% 95%) 100%);
+    --shadow-soft: 0 4px 20px -4px hsl(30 25% 15% / 0.08);
+    --shadow-elevated: 0 8px 30px -8px hsl(30 25% 15% / 0.12);
+    --shadow-glow: 0 0 40px hsl(142 45% 38% / 0.15);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 30 20% 10%;
+    --foreground: 45 30% 95%;
+
+    --card: 30 18% 14%;
+    --card-foreground: 45 30% 95%;
+
+    --popover: 30 18% 14%;
+    --popover-foreground: 45 30% 95%;
+
+    --primary: 142 50% 50%;
+    --primary-foreground: 30 20% 10%;
+
+    --secondary: 30 20% 20%;
+    --secondary-foreground: 45 30% 90%;
+
+    --muted: 30 15% 20%;
+    --muted-foreground: 45 20% 60%;
+
+    --accent: 38 80% 55%;
+    --accent-foreground: 30 20% 10%;
+
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 50% 50%;
+    --success-foreground: 30 20% 10%;
+
+    --border: 30 15% 25%;
+    --input: 30 15% 25%;
+    --ring: 142 50% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Nunito', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-earth {
+    background: var(--gradient-earth);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply min-h-screen gradient-earth;
+  }
+
+  .content-wrapper {
+    @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-elevated hover:-translate-y-1;
+  }
+
+  /* Enhanced hover effects */
+  .hover-lift {
+    @apply transition-all duration-300 ease-out;
+  }
+  
+  .hover-lift:hover {
+    @apply -translate-y-0.5 shadow-soft;
+  }
+
+  .card-hover-lift {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  .card-hover-lift:hover {
+    @apply -translate-y-1 shadow-elevated;
+  }
+
+  .btn-hover-glow {
+    @apply transition-all duration-300;
+  }
+
+  .btn-hover-glow:hover {
+    @apply shadow-glow;
+  }
+
+  /* Shimmer effect for skeleton */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      hsl(var(--muted)) 0%,
+      hsl(var(--secondary)) 50%,
+      hsl(var(--muted)) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s ease-in-out infinite;
+  }
+}
+
+/* Page transition */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-page-enter {
+  animation: page-enter 0.5s ease-out;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page {
+  animation: fadeIn 0.3s ease-out both;
+}
